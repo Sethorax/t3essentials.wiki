@@ -1,4 +1,4 @@
-# Typoscript Configuration
+# Typoscript Settings
 
 Almost every aspect or feature this extension offers can be controlled via typoscript.  
 
