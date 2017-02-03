@@ -1,4 +1,4 @@
-**Typoscript Settings**
+**[Typoscript Settings](Typoscript Settings)**
 
 - [Page](Typoscript Settings#page)
 - [Performance](Typoscript Settings#performance)
