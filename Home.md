@@ -2,4 +2,4 @@
 
 ### Overview
 
-- [Typoscript Configuration](Typoscript Configuration)
+- [Typoscript Settings](Typoscript Settings)
