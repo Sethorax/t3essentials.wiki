@@ -1,6 +1,6 @@
 **Typoscript Settings**
 
-- [Page](Typoscript Configuration#page)
-- [Performance](Typoscript Configuration#performance)
-- [SEO](Typoscript Configuration#seo)
-- [Services](Typoscript Configuration#services)
+- [Page](Typoscript Settings#page)
+- [Performance](Typoscript Settings#performance)
+- [SEO](Typoscript Settings#seo)
+- [Services](Typoscript Settings#services)
